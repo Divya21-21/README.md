@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="manifest" href="manifest.json">
+
+  <meta charset="UTF-8">
+  <title>EduAccess - Class 10 Learning</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Accessibility -->
+  <meta name="description" content="Low bandwidth accessible education for Class 10 students">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>EduAccess</h1>
+  <p>Accessible Learning for Class 10</p>
+</header>
+
+<main>
+  <section id="subjects">
+    <button onclick="openSubject('maths')">Mathematics</button>
+    <button onclick="openSubject('science')">Science</button>
+    <button onclick="openSubject('social')">Social Science</button>
+    <button onclick="openSubject('english')">English</button>
+  </section>
+
+  <section id="content">
+    <p>Select a subject to start learning.</p>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 EduAccess</p>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("service-worker.js");
+  }
+</script>
+
+</body>
+</html>
